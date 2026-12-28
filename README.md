@@ -29,7 +29,7 @@ J'ai voulu comparer un profil d'aile classique (**NACA 0012**) et un **cercle** 
 ### Le Cercle : 0 point calculé
 Pour le cercle, XFLR5 m'a affiché `Number of data points = 0`. Le solveur (XFoil) n'a réussi à converger sur aucun angle.
 
-![Non-convergence cercle](images/cercle_non_convergence.png)
+![Non-convergence cercle](images/cercle_non_convergence.png.)
 
 ce qui est normal car XFoil est fait pour des profils fins où l'air reste collé. Sur un cercle, l'écoulement décolle trop violemment à l'arrière et crée un gros sillage (tourbillon) que le solveur ne sait pas gérer. Pour vraiment simuler le cercle, il faudrait passer sur un vrai code CFD (ex : OpenFOAM / Navier-Stokes).
 
