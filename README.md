@@ -22,12 +22,14 @@ J'ai voulu comparer un profil d'aile classique (**NACA 0012**) et un **cercle** 
  **Bas droit — `Cd` en fonction de `Alpha` (Traînée selon l'angle) :**  
    Plus on incline l'aile (`Alpha` de `0°` à `10°`), plus la traînée augmente doucement, passant d'environ `0,0051` à `0,0105`.
 
-![Polaires NACA 0012](https://github.com/ZzrCode/naca0012-vs-cercle-xflr5/blob/main/naca0012-vs-cercle/Images/naca0012_polars.png?raw=true)
+![Polaires NACA 0012](![Polaires NACA 0012](https://github.com/ZzrCode/naca0012-vs-cercle-xflr5/blob/main/naca0012-vs-cercle/Images/naca0012_polars.png?raw=true)
+)
 
 ### Le Cercle : 0 point calculé
 Pour le cercle, XFLR5 m'a affiché `Number of data points = 0`. Le solveur (XFoil) n'a réussi à converger sur aucun angle.
 
-![Non-convergence cercle](https://github.com/ZzrCode/naca0012-vs-cercle-xflr5/blob/main/naca0012-vs-cercle/Images/cercle_non_convergence.png?raw=true)
+![Non-convergence cercle](![Non-convergence cercle](https://github.com/ZzrCode/naca0012-vs-cercle-xflr5/blob/main/naca0012-vs-cercle/Images/cercle_non_convergence.png?raw=true)
+)
 
 ce qui est normal car XFoil est fait pour des profils fins où l'air reste collé. Sur un cercle, l'écoulement décolle trop violemment à l'arrière et crée un gros sillage (tourbillon) que le solveur ne sait pas gérer. Pour vraiment simuler le cercle, il faudrait passer sur un vrai code CFD (ex : OpenFOAM / Navier-Stokes).
 
