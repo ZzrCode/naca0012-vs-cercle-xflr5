@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36906405/README.md)
 # NACA 0012 vs Cercle sur XFLR5
 
 J'ai voulu comparer un profil d'aile classique (**NACA 0012**) et un **cercle** en 2D sur XFLR5 (v6.61) pour voir la différence entre leurs courbes de portance (Cl) et de traînée (Cd).
@@ -24,26 +23,25 @@ J'ai voulu comparer un profil d'aile classique (**NACA 0012**) et un **cercle** 
  **Bas droit — `Cd` en fonction de `Alpha` (Traînée selon l'angle) :**  
    Plus on incline l'aile (`Alpha` de `0°` à `10°`), plus la traînée augmente doucement, passant d'environ `0,0051` à `0,0105`.
 
-![Polaires NACA 0012](images/naca0012_polars.png)
+![Polaires NACA 0012](Images/naca0012_polars.png)
 
 ### Le Cercle : 0 point calculé
 Pour le cercle, XFLR5 m'a affiché `Number of data points = 0`. Le solveur (XFoil) n'a réussi à converger sur aucun angle.
 
-![Non-convergence cercle](images/cercle_non_convergence.png.)
+![Non-convergence cercle](Images/cercle_non_convergence.png)
 
 ce qui est normal car XFoil est fait pour des profils fins où l'air reste collé. Sur un cercle, l'écoulement décolle trop violemment à l'arrière et crée un gros sillage (tourbillon) que le solveur ne sait pas gérer. Pour vraiment simuler le cercle, il faudrait passer sur un vrai code CFD (ex : OpenFOAM / Navier-Stokes).
 
 ## Contenu du dossier
 ```text
-├── images/
+├── Images/
 │   ├── naca0012_polars.png
 │   └── cercle_non_convergence.png
-├── results/
+├── Résultat/
 │   ├── naca0012_polar_Re5.56e6_M0.24.txt
 │   └── cercle_polar_Re5.56e6_M0.24.txt
-├── simulation/
+├── src/
 │   ├── generate_circle.py
 │   ├── cercle.dat
 │   └── naca0012_vs_cercle_Re5.56e6.xfl
 └── README.md
-```
