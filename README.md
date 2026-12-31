@@ -8,7 +8,7 @@ J'ai voulu comparer un profil d'aile classique (NACA 0012) et un cercle en 2D su
 - **NCrit** : 9
 - **Angles d'incidence (Alpha)** : de 0° à 10°, par pas de 1°
 - **Type de polaire** : T1 (vitesse fixe)
-- **Transition forcée** : x/c = 1 (extrados et intrados)
+- **Transition forcée** : x/c = 1 <---100 % de la corde
 
 ## Ce que j'ai obtenu
 
