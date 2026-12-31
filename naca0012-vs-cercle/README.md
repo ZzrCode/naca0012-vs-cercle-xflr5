@@ -9,7 +9,7 @@ J'ai voulu comparer un profil d'aile classique (NACA 0012) et un cercle en 2D su
 - **Angles d'incidence (Alpha)** : de 0° à 10°, par pas de 1°
 - **Type de polaire** : T1 (vitesse fixe)
 - **Transition forcée** : x/c = 1 (extrados et intrados)
-![naca0012-vs-cercle/Images/cercle_non_convergence.png]
+
 ## Ce que j'ai obtenu
 
 ### Le NACA 0012 : fonctionne
