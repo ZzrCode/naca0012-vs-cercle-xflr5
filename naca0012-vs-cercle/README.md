@@ -1,6 +1,6 @@
 # NACA 0012 vs Cercle sur XFLR5
 
-J'ai voulu comparer un profil d'aile classique (**NACA 0012**) et un **cercle** en 2D sur XFLR5 (v6.61) pour voir la différence entre leurs courbes de portance (Cl) et de traînée (Cd).
+J'ai voulu comparer un profil d'aile classique (NACA 0012) et un cercle en 2D sur XFLR5 (v6.61) pour voir la différence entre leurs courbes de portance (Cl) et de traînée (Cd).
 
 ## Paramètres de la simulation
 - **Reynolds** : 5,56 × 10⁶ (correspondant à une vitesse d'environ 300 km/h sur une corde de 1 m)
@@ -13,13 +13,13 @@ J'ai voulu comparer un profil d'aile classique (**NACA 0012**) et un **cercle** 
 ## Ce que j'ai obtenu
 
 ### Le NACA 0012 : fonctionne
- **Haut gauche — `Cl` en fonction de `Cd` (Portance selon Traînée) :**  
+ **Haut gauche : `Cl` en fonction de `Cd` (Portance selon Traînée) :**  
    Plus l'aile crée de portance (`Cl` monte de `0` à environ `1,18`), plus elle freine (`Cd` monte d'environ `0,0051` à `0,0105`).
 
- **Haut droit — `Cl` en fonction de `Alpha` (Portance selon l'angle) :**  
+ **Haut droit : `Cl` en fonction de `Alpha` (Portance selon l'angle) :**  
    Plus on incline l'aile (`Alpha` de `0°` à `10°`), plus elle porte. La courbe monte en ligne droite de `0` à environ `1,18`.
 
- **Bas droit — `Cd` en fonction de `Alpha` (Traînée selon l'angle) :**  
+ **Bas droit : `Cd` en fonction de `Alpha` (Traînée selon l'angle) :**  
    Plus on incline l'aile (`Alpha` de `0°` à `10°`), plus la traînée augmente doucement, passant d'environ `0,0051` à `0,0105`.
 
 ![Polaires NACA 0012]([naca0012-vs-cercle/Images/naca0012_polars.png](https://github.com/ZzrCode/naca0012-vs-cercle-xflr5/blob/667cadddbd59e2fde0245ca8932fd8aa84a42bcd/naca0012-vs-cercle/Images/naca0012_polars.png))
